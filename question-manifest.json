@@ -1,0 +1,104 @@
+{
+  "question_set_version": "qs-3.0",
+  "question_count": 10,
+  "questions": [
+    {
+      "id": "q01_systems",
+      "options": [
+        "none",
+        "1_3",
+        "4_10",
+        "11_50",
+        "50_plus",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q02_criticality",
+      "options": [
+        "contained",
+        "noticeable",
+        "serious",
+        "severe",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q03_detect",
+      "options": [
+        "automated_named_team",
+        "monitoring_passive",
+        "downstream_report",
+        "external_party",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q04_escalate",
+      "options": [
+        "staffed_rota_path",
+        "oncall_needs_senior",
+        "single_named_person",
+        "inbox_next_day",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q05_authority",
+      "options": [
+        "documented_standing",
+        "implied_authority",
+        "requires_convening",
+        "nobody",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q06_exercised",
+      "options": [
+        "live_or_simulation_recent",
+        "historic_or_tabletop",
+        "never",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q07_conflict",
+      "options": [
+        "assigned_written",
+        "assigned_contested",
+        "resolved_in_moment",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q08_capability",
+      "options": [
+        "full_range",
+        "stop_no_reverse",
+        "throttle_only",
+        "requires_release_or_vendor",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q09_tested",
+      "options": [
+        "tested_recent_recorded",
+        "tested_historic",
+        "lower_environment_only",
+        "design_or_vendor_assurance",
+        "not_known"
+      ]
+    },
+    {
+      "id": "q10_confidence",
+      "options": [
+        "tested",
+        "documented",
+        "assumed",
+        "unknown"
+      ]
+    }
+  ]
+}

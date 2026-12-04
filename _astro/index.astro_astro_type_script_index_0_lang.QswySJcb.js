@@ -1,0 +1,1 @@
+import{n as e,t}from"./analytics.DZU1sWjV.js";var n=!1,r=()=>{!n&&t()&&(n=!0,e(`sample_verdict_viewed`))};r(),window.addEventListener(`intervene:consent`,r);

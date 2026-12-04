@@ -1,0 +1,1 @@
+function e(){return window.interveneAnalytics?.hasConsent()===!0}function t(t,n={}){if(!e())return;let r=window.gtag;if(typeof r==`function`)try{r(`event`,t,n)}catch{}}export{t as n,e as t};
